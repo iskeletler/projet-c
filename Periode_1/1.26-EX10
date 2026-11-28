@@ -1,0 +1,25 @@
+int main()
+{
+    int duree;
+
+    printf("calcule du prix de la seance: \n");
+    scanf("%d", &duree);
+
+    if (duree < 0)
+    {
+        printf("invalid");
+    }
+    else if(duree <= 10)
+    {
+        printf("le prix est %.2f \n", duree * 0.10);
+    }
+        else if (duree <= 60)
+        {
+            printf("le prix est %.2f \n", duree * 0.08);
+        }
+            else
+            {
+                printf("le prix est %.2f \n", duree * 0.05);
+            }
+    return 0;
+}
