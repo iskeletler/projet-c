@@ -1,0 +1,17 @@
+int main()
+{
+    int note;
+
+    printf("note est il prise: ");
+    scanf("%d", &note);
+
+    if(note >= 0 && note <= 20)
+    {
+        printf("note prise\n");
+    }
+    else
+    {
+        printf("note non prise\n");
+    }
+    return 0;
+}
