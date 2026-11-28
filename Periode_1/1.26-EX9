@@ -1,0 +1,18 @@
+int main()
+{
+    int badgeValide = 1;
+    int pinCorrect = 1;
+
+    printf("inserer le badge et pin: \n");
+
+    if (badgeValide && pinCorrect)
+    {
+        printf("acces autorise\n");
+    }
+    else
+    {
+        printf("acces refuse\n");
+    }
+    return 0;
+
+}
