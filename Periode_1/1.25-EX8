@@ -1,0 +1,29 @@
+#include <stdio.h>
+
+int main()
+{
+    int dBm;
+
+    printf("calcul du niveau du dBm; \n");
+
+    printf("le niveau est a: ");
+    scanf("%d", &dBm);
+
+    if (dBm >= -50)
+    {
+        printf("EXCELLENT\n");
+    }
+    else if (dBm >= -70)
+    {
+        printf("CORRECT\n");
+    }
+        else if (dBm >= -85)
+        {
+            printf("FAIBLE\n");
+        }
+            else
+            {
+                printf("CRITIQUE");
+            }
+    return 0;
+}
