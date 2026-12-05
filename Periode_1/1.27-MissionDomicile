@@ -1,0 +1,21 @@
+int main()
+{
+    int pourcentageBat;
+
+    printf ("entrez la valeur en %% du niveau de batterie\n");
+    scanf ("%d", &pourcentageBat);
+
+    if(pourcentageBat >= 0 && pourcentageBat <= 100)
+    {
+        if (pourcentageBat < 15)
+            printf("CRITIQUE");
+        else if(pourcentageBat < 30)
+            printf("FAIBLE");
+        else if (pourcentageBat < 80)
+            printf("CORRECT");
+            else("BATTERIE CHARGEE");
+    }
+    else printf("la valeur choisis est incorrect : 0-100%%\n");
+
+    return 0;
+}
